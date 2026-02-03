@@ -1,0 +1,156 @@
+/* Payment History Page Styles */
+
+.payment-history-page {
+    padding: calc(70px + var(--space-2xl)) 0 var(--space-3xl);
+    min-height: 100vh;
+}
+
+.page-title {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    font-size: 2rem;
+    margin-bottom: var(--space-2xl);
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: var(--space-3xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-xl);
+}
+
+.empty-state h3 {
+    margin-bottom: var(--space-md);
+}
+
+.empty-state p {
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-xl);
+}
+
+/* Table */
+.payments-table-wrapper {
+    background: var(--bg-card);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.payments-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.payments-table th,
+.payments-table td {
+    padding: var(--space-lg);
+    text-align: left;
+    border-bottom: 1px solid var(--border-secondary);
+}
+
+.payments-table th {
+    background: var(--bg-tertiary);
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.payments-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.payments-table tbody tr:hover {
+    background: rgba(139, 92, 246, 0.05);
+}
+
+/* Type Badge */
+.type-badge {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-md);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.type-badge.subscription {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.2) 0%, rgba(255, 165, 0, 0.2) 100%);
+    color: #FFD700;
+}
+
+.type-badge.rent {
+    background: rgba(139, 92, 246, 0.2);
+    color: var(--primary-light);
+}
+
+/* Comic Link */
+.comic-link {
+    color: var(--primary);
+}
+
+.comic-link:hover {
+    text-decoration: underline;
+}
+
+/* Amount */
+.amount {
+    font-weight: 600;
+    color: var(--success);
+}
+
+/* Status */
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    text-transform: capitalize;
+}
+
+.status-icon {
+    font-size: 1rem;
+}
+
+.status-icon.success {
+    color: var(--success);
+}
+
+.status-icon.warning {
+    color: var(--warning);
+}
+
+.status-icon.error {
+    color: var(--error);
+}
+
+.status.completed {
+    color: var(--success);
+}
+
+.status.pending {
+    color: var(--warning);
+}
+
+.status.failed {
+    color: var(--error);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .payments-table-wrapper {
+        overflow-x: auto;
+    }
+
+    .payments-table {
+        min-width: 600px;
+    }
+
+    .payments-table th,
+    .payments-table td {
+        padding: var(--space-md);
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,229 @@
+/* Comic Detail Page Styles */
+
+.comic-detail-page {
+    padding: calc(70px + var(--space-2xl)) 0 var(--space-3xl);
+    min-height: 100vh;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    font-family: var(--font-family);
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-bottom: var(--space-xl);
+    transition: color var(--transition-fast);
+}
+
+.back-btn:hover {
+    color: var(--primary);
+}
+
+.comic-detail-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: var(--space-3xl);
+}
+
+/* Cover Section */
+.comic-cover-section {
+    position: sticky;
+    top: calc(70px + var(--space-xl));
+    align-self: start;
+}
+
+.cover-wrapper {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.cover-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Info Section */
+.comic-info-section {
+    padding-top: var(--space-md);
+}
+
+.comic-info-section .genre-badge {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-md);
+    background: rgba(139, 92, 246, 0.2);
+    color: var(--primary-light);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-md);
+}
+
+.comic-info-section .comic-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: var(--space-sm);
+}
+
+.comic-info-section .comic-author {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-xl);
+}
+
+/* Stats */
+.comic-stats {
+    display: flex;
+    gap: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    color: var(--text-secondary);
+}
+
+.stat-icon {
+    font-size: 1.1rem;
+}
+
+.stat-icon.star {
+    color: #FFD700;
+}
+
+/* Description */
+.comic-description {
+    margin-bottom: var(--space-xl);
+}
+
+.comic-description h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-md);
+}
+
+.comic-description p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.comic-publisher {
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-xl);
+}
+
+/* Actions */
+.comic-actions {
+    padding-top: var(--space-xl);
+    border-top: 1px solid var(--border-secondary);
+}
+
+.access-granted {
+    text-align: center;
+}
+
+.access-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md) var(--space-xl);
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--success);
+    font-weight: 600;
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.access-type {
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+.access-locked {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-lg);
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.lock-icon {
+    font-size: 1.5rem;
+    color: var(--warning);
+}
+
+.access-locked p {
+    color: var(--text-secondary);
+}
+
+.purchase-options {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.purchase-options .btn {
+    flex: 1;
+}
+
+.preview-btn {
+    width: 100%;
+}
+
+/* Not Found */
+.comic-not-found {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xl);
+    padding-top: 70px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .comic-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .comic-cover-section {
+        position: static;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .comic-info-section .comic-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .comic-info-section .comic-author {
+        text-align: center;
+    }
+
+    .comic-stats {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .purchase-options {
+        flex-direction: column;
+    }
+}
